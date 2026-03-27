@@ -1,0 +1,35 @@
+# --- Git 忽略敏感文件 ---
+.env
+client_secrets.json
+oauth_token.json
+oauth_token.pickle
+token.json
+token.pickle
+credentials.json
+*.pem
+*.key
+
+# --- Python 基础 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+env/
+venv/
+build/
+dist/
+
+# --- 项目产出 & 输入 ---
+channels.txt
+output/
+transcripts/
+
+# --- 系统与 IDE ---
+.DS_Store
+.vscode/
+.idea/
+*.log
+.antigravity/
+.mcp/
+.cursor/
+.ipynb_checkpoints/
